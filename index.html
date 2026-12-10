@@ -951,13 +951,13 @@
     return `<article class="proj reveal${i % 2 ? ' flip' : ''}" id="p-${it.id}">
       <div class="proj-media"><div class="browser">
         <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">${IC.lock}${esc(it.url)}</span><span class="live">LIVE</span></div>
-        <button class="screen" type="button" data-open="${it.id}" aria-label="${esc(it.title)}: ${esc(tr('ui.watch'))}">
+        <button class="screen" type="button" data-open="${it.id}" aria-label="${esc(L(it.title))}: ${esc(tr('ui.watch'))}">
           <video muted loop playsinline preload="none" poster="${it.poster}">${vtype(it.video)}</video>
           <span class="hint">${IC.play}${esc(tr('ui.watch'))}</span></button>
       </div></div>
       <div class="proj-body">
         <div class="ptop"><span class="idx">${String(i + 1).padStart(2, '0')}</span><span class="sep"></span><span>${it.year}</span><span class="badge">${esc(L(it.badge))}</span></div>
-        <h3>${esc(it.title)}</h3>
+        <<h3>${esc(L(it.title))}</h3>
         <p class="role">${esc(L(it.role))}</p>
         <p class="lead">${esc(L(it.lead))}</p>
         <p class="desc">${esc(L(it.desc))}</p>
